@@ -35,4 +35,16 @@ public class MaxHeapTest {
         assertEquals(3, heap.size());
 
     }
+
+    @Test
+    public void testRemoveMax(){
+        MaxHeap heap = new MaxHeap();
+        heap.insert(10);
+        heap.insert(30);
+        heap.insert(20);
+
+        assertEquals(30, heap.removeMax());
+        assertEquals(2, heap.size());
+        assertEquals(20, heap.peek());
+    }
 }
