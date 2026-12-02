@@ -27,4 +27,19 @@ public class MaxHeap {
 
         return heap[0];
     }
+
+    //Returns the index of the parent
+    private int getParent(int index){
+        return (index - 1) / 2;
+    }
+
+    //return te index of the left child
+    private int getLeftChild(int index){
+        return 2 * index + 1;
+    }
+
+    //Returns the index of the right child
+    private int getRightChild(int index){
+        return 2 * index + 2;
+    }
 }
