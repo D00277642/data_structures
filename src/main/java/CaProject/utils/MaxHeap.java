@@ -69,4 +69,16 @@ public class MaxHeap {
             index = parent;
         }
     }
+
+    //removes and returns the largest value
+    public int removeMax(){
+        if(isEmpty()){
+            throw new IllegalStateException("Heap is empty");
+        }
+
+        int max = heap[0];
+        heap[0] = heap[count - 1];
+        count--;
+        return max;
+    }
 }

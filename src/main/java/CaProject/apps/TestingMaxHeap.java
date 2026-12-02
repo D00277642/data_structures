@@ -14,5 +14,7 @@ public class TestingMaxHeap {
         System.out.println("Heap size: " + heap.size());
         System.out.println("Is heap empty: " + heap.isEmpty());
         System.out.println("Largest value: " + heap.peek());
+        System.out.println("Removed value: " + heap.removeMax());
+        System.out.println("Heap size after removal: " + heap.size());
     }
 }
