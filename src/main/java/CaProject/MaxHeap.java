@@ -8,4 +8,9 @@ public class MaxHeap {
 
     //Keeps track of how many values are stored.
     private int count = 0;
+
+    //Returns the number of stored values
+    public int size(){
+        return count;
+    }
 }
