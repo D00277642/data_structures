@@ -11,4 +11,16 @@ public class MaxHeapTest {
         assertEquals(0, heap.size());
         assertTrue(heap.isEmpty());
     }
+
+    @Test
+    public void testInsert(){
+        MaxHeap heap = new MaxHeap();
+
+        heap.insert(10);
+        heap.insert(20);
+        heap.insert(30);
+
+        assertEquals(3, heap.size());
+        assertFalse(heap.isEmpty());
+    }
 }
