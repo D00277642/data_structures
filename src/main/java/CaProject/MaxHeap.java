@@ -1,0 +1,11 @@
+package CaProject;
+
+public class MaxHeap {
+    //Sets the starting capacity of the heap to 10.
+    private final static int INITIAL_SIZE = 10;
+    //Creates an array to store the values
+    private int[] heap = new int[INITIAL_SIZE];
+
+    //Keeps track of how many values are stored.
+    private int count = 0;
+}
