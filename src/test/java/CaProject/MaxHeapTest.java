@@ -47,4 +47,18 @@ public class MaxHeapTest {
         assertEquals(2, heap.size());
         assertEquals(20, heap.peek());
     }
+
+    @Test
+    public void testDuplicates(){
+        MaxHeap heap = new MaxHeap();
+        heap.insert(30);
+        heap.insert(10);
+        heap.insert(30);
+
+        assertEquals(3, heap.size());
+        assertEquals(30, heap.removeMax());
+        assertEquals(30, heap.removeMax());
+        assertEquals(10, heap.removeMax());
+        assertTrue(heap.isEmpty());
+    }
 }
