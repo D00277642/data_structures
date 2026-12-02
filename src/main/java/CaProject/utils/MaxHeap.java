@@ -42,4 +42,11 @@ public class MaxHeap {
     private int getRightChild(int index){
         return 2 * index + 2;
     }
+
+    //swaps two values in the heap
+    private void swap(int index1, int index2){
+        int temp = heap[index1];
+        heap[index1] = heap[index2];
+        heap[index2] = temp;
+    }
 }
