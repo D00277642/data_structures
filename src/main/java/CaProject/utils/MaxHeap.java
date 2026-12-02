@@ -79,6 +79,24 @@ public class MaxHeap {
         int max = heap[0];
         heap[0] = heap[count - 1];
         count--;
+        heapifyDown(0);
         return max;
+    }
+
+    //Moves a value down to maintan the max-heap property
+    private void heapifyDown(int index){
+        while(getLeftChild(index) < count){
+            int largest = getLeftChild(index);
+            int right = getRightChild(index);
+
+            if(right < count && heap[right] > heap[largest]){
+                largest = right;
+            }
+            if(heap[index] >= heap[largest]){
+                break;
+            }
+            swap(index, largest);
+            index = largest;
+        }
     }
 }
