@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  * Tests size(), get() and add() logic
  */
-public class DynamicArray {
+public class DynamicArrayCoreTests {
     @Test
     void size_PopulatedList() {
         DynamicArray myList = new DynamicArray();
