@@ -13,4 +13,9 @@ public class MaxHeap {
     public int size(){
         return count;
     }
+
+    //Check if the heap s empty
+    public boolean isEmpty(){
+        return count == 0;
+    }
 }
