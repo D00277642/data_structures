@@ -58,5 +58,15 @@ public class MaxHeap {
 
         heap[count] = value;
         count++;
+        heapifyUp(count - 1);
+    }
+
+    //move a value up to maintain the max-heap property
+    private void heapifyUp(int index){
+        while(index > 0 && heap[index] > heap[getParent(index)]){
+            int parent = getParent(index);
+            swap(index, parent);
+            index = parent;
+        }
     }
 }
