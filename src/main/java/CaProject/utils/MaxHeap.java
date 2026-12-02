@@ -49,4 +49,14 @@ public class MaxHeap {
         heap[index1] = heap[index2];
         heap[index2] = temp;
     }
+
+    //Adds a new value to the heap
+    public void insert(int value){
+        if(count == heap.length){
+            throw new IllegalStateException("Heap is full");
+        }
+
+        heap[count] = value;
+        count++;
+    }
 }
