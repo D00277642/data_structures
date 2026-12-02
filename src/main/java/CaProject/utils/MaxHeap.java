@@ -1,4 +1,4 @@
-package CaProject;
+package CaProject.utils;
 
 public class MaxHeap {
     //Sets the starting capacity of the heap to 10.
