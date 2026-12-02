@@ -18,4 +18,13 @@ public class MaxHeap {
     public boolean isEmpty(){
         return count == 0;
     }
+
+    //Returns the largest value without removing it
+    public int peek(){
+        if(isEmpty()){
+            throw new IllegalStateException("Heap is empty");
+        }
+
+        return heap[0];
+    }
 }
