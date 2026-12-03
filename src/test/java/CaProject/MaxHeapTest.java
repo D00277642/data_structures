@@ -61,4 +61,17 @@ public class MaxHeapTest {
         assertEquals(10, heap.removeMax());
         assertTrue(heap.isEmpty());
     }
+
+    @Test
+    public void testNegativeValues(){
+        MaxHeap heap = new MaxHeap();
+        heap.insert(-10);
+
+        heap.insert(-30);
+        heap.insert(-5);
+        assertEquals(-5, heap.removeMax());
+        assertEquals(-10, heap.removeMax());
+        assertEquals(-30, heap.removeMax());
+        assertTrue(heap.isEmpty());
+    }
 }
