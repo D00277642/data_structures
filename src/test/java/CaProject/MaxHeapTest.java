@@ -74,4 +74,12 @@ public class MaxHeapTest {
         assertEquals(-30, heap.removeMax());
         assertTrue(heap.isEmpty());
     }
+
+    @Test
+    public void testRemoveEmpty(){
+        MaxHeap heap = new MaxHeap();
+        assertThrows(IllegalStateException.class, () -> {
+            heap.removeMax();
+        });
+    }
 }
