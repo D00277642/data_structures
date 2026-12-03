@@ -138,6 +138,60 @@ For example, removing 100 from the previous heap moves 70 to the root.
 
 90 is now the largest value and is stored at the root.
 
+_**Time Complexity**_
+
+Time complexity describes how the performance of an operation changes as the number of values increases.
+
+_**Operation           Best Case           Worst Case**_
+
+insert()            O(1)                O(log n)
+
+removeMax()         O(1)                O(log n)
+
+peek()              O(1)                O(1)
+
+size()              O(1)                O(1)
+
+isEmpty()           O(1)                O(1)
+
+
+These time complexities describe how a MaxHeap performs in general as the number of values (n) increases, 
+even though my implementation has a fixed capacity of 10 values.
+
+_**Insertion**_
+
+* Best case: O(1) because the new value is already in the correct position and no swaps are needed.
+* Worst case: O(log n) because the new value may need to move from the bottom of the tree to the root.
+
+_**Removal**_
+
+* Best case: O(1) because the replacement value is already in the correct position.
+* Worst case: O(log n) because the replacement value may need to move from the root to the bottom of the tree. 
+
+Insertion and removal have a worst-case time complexity of O(log n) because a complete binary tree has a logarithmic height.
+
+The average-case performance of insertion and removal depends on the values stored in the heap and how many swaps are required. Both operations have an upper bound of O(log n).
+
+_**Peek**_
+
+O(1) because the largest value is always stored at index 0.
+
+_**Size**_
+
+O(1) because the count variable stores the number of values in the heap.
+
+_**isEmpty**_
+
+O(1) because it only checks whether count equals 0.
+
+_**Space Complexity**_
+
+An array-based Maxheap generally requires O(n) storage when its capacity is proportional to the number of elements.
+
+However, my implementation uses a fixed array capacity of 10 values, meaning its storage remains constant at O(1).
+
+My heapify methods also use O(1) additional space because they use loops and temporary variables instead of recursion.
+
 _**Research References**_
 
 GeeksforGeeks - Introduction
