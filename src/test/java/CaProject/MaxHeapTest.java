@@ -82,4 +82,13 @@ public class MaxHeapTest {
             heap.removeMax();
         });
     }
+
+    @Test
+    public void testPeekEmpty(){
+        MaxHeap heap = new MaxHeap();
+
+        assertThrows(IllegalStateException.class, () -> {
+            heap.peek();
+        });
+    }
 }
