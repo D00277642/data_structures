@@ -214,6 +214,36 @@ It also only stores integer values.
 
 I chose this approach to keep my implementation simple and focus on understanding the core MaxHeap operations.
 
+_**MaxHeap VS Unsorted Array**_
+
+A MaxHeap and an unsorted array can both store integer values. 
+However, they organise and access their values differently.
+
+_**Operation                    MaxHeap(worst case)         Unsorted Array(worst case)**_
+
+Insertion                       O(log n)                    O(n)
+
+Find largest value              O(1)                        O(n)
+
+Remove largest value            O(log n)                    O(n)
+
+Search for a specific value     O(n)                        O(n)
+
+_**When is a MaxHeap better?**_
+
+A MaxHeap is better when the largest value needs to be accessed or removed regularly, such as in a task priority system.
+
+_**When is an unsorted array better?**_
+
+An unsorted array is better when values are frequently added but finding the largest value is not a regular requirement.
+
+_**Trade-offs**_
+
+A MaxHeap may require additional swaps when inserting values, whereas an unsorted array can simply add a value to the next available position.
+
+However, a MaxHeap provides faster access to the largest value because it is always stored at the root.
+
+
 _**Research References**_
 
 GeeksforGeeks - Introduction
