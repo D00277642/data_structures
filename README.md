@@ -243,6 +243,39 @@ A MaxHeap may require additional swaps when inserting values, whereas an unsorte
 
 However, a MaxHeap provides faster access to the largest value because it is always stored at the root.
 
+_**Real-World Application - Task Priority System**_
+
+A MaxHeap can be used to implement a priority queue where tasks with the highest priority are processed first.
+
+For my implementation, i created a task priority system.
+
+This could represent an IT support system where urgent support tickets need to be handled before less urgent tickets.
+
+My application inserts the following priority values:
+
+3, 8, 1, 10, 5
+
+The removeMax() method is used to remove and process the highest priority value first.
+
+Tasks are processed in the followig order:
+
+10, 8, 5, 3, 1
+
+_**Why use a MaxHeap?**_
+
+A MaxHeap is suitable for this application because:
+
+* The highest priority value is always sorted at the root.
+* New priorities can be inserted efficiently.
+* The highest priority value can be removed efficiently.
+* The entire array does not need to be sorted after each insertion.
+
+_**When would another data structure be better?**_
+
+If tasks needed to be processed in the order they arrived rather than by priority,
+a standard FIFO queue would be more suitable.
+
+My implementation is a simplified example that stores integer priority values rather than complete task objects.
 
 _**Research References**_
 
