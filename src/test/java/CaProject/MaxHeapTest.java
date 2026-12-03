@@ -91,4 +91,17 @@ public class MaxHeapTest {
             heap.peek();
         });
     }
+
+    @Test
+    public void testFullHeap(){
+        MaxHeap heap = new MaxHeap();
+
+        for(int i = 0; i < 10; i++){
+            heap.insert(i);
+        }
+        assertEquals(10, heap.size());
+        assertThrows(IllegalStateException.class, () -> {
+            heap.insert(11);
+        });
+    }
 }
