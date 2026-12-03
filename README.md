@@ -192,6 +192,28 @@ However, my implementation uses a fixed array capacity of 10 values, meaning its
 
 My heapify methods also use O(1) additional space because they use loops and temporary variables instead of recursion.
 
+_**Strengths and Weaknesses**_
+
+_**Strengths**_
+* Quick access to the largest value with a time complexity of O(1).
+* Efficient insertion and removal with a worst-case time complexity of O(log n).
+* Can be stored using an array without needing pointers.
+* Useful for priority queues and task scheduling.
+
+_**Weaknesses**_
+* Searching for a specific value can take O(n) time.
+* The values in the heap are not fully sorted.
+* Insertion and removal may require multiple swaps to maintain the MaxHeap property.
+* It is not designed for quickly accessing the smallest value.
+
+_**Limitations of My Implementation**_
+
+My implementation has a fixed capacity of 10 values and cannot automatically increase in size.
+
+It also only stores integer values.
+
+I chose this approach to keep my implementation simple and focus on understanding the core MaxHeap operations.
+
 _**Research References**_
 
 GeeksforGeeks - Introduction
