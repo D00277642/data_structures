@@ -221,7 +221,7 @@ However, they organise and access their values differently.
 
 _**Operation                    MaxHeap(worst case)         Unsorted Array(worst case)**_
 
-Insertion                       O(log n)                    O(n)
+Insertion                       O(log n)                    O(1)
 
 Find largest value              O(1)                        O(n)
 
@@ -247,7 +247,7 @@ _**Real-World Application - Task Priority System**_
 
 A MaxHeap can be used to implement a priority queue where tasks with the highest priority are processed first.
 
-For my implementation, i created a task priority system.
+For my implementation, I created a task priority system.
 
 This could represent an IT support system where urgent support tickets need to be handled before less urgent tickets.
 
@@ -257,7 +257,7 @@ My application inserts the following priority values:
 
 The removeMax() method is used to remove and process the highest priority value first.
 
-Tasks are processed in the followig order:
+Tasks are processed in the following order:
 
 10, 8, 5, 3, 1
 
@@ -265,7 +265,7 @@ _**Why use a MaxHeap?**_
 
 A MaxHeap is suitable for this application because:
 
-* The highest priority value is always sorted at the root.
+* The highest priority value is always stored at the root.
 * New priorities can be inserted efficiently.
 * The highest priority value can be removed efficiently.
 * The entire array does not need to be sorted after each insertion.
@@ -276,6 +276,27 @@ If tasks needed to be processed in the order they arrived rather than by priorit
 a standard FIFO queue would be more suitable.
 
 My implementation is a simplified example that stores integer priority values rather than complete task objects.
+
+_**How to run my project**_
+
+1. Clone the Git repository. 
+2. Open the project in IntelliJ IDEA. 
+3. Allow Maven to load the dependencies. 
+4. Navigate to the CaProject.apps package. 
+5. Run TestingMaxHeap.java.
+
+_**Running the Task Priority System**_
+
+1. Navigate to the Caproject.apps package.
+2. Run TaskPrioritySystem.java
+
+_**Using the MaxHeap**_
+
+Create a MaxHeap object and use insert() to add values, peek() to view the largest value and removeMax() to remove the largest value.
+
+Running the Tests
+
+Navigate to MaxHeapTest.java in the test directory and run the JUnit tests.
 
 _**Research References**_
 
