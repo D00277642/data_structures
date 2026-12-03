@@ -33,7 +33,44 @@ The root is stored at index 0. The parent and child positions are calculated usi
 * Left child: 2 * index + 1
 * Right child: 2 * index + 2
 
-These formulas are used in my implementation to find the parent and child nodes
+These formulas are used in my implementation to find the parent and child nodes.
+
+_**Core ADT Operation**_
+
+The main operations of a MaxHeap are insertion, removal and peek.
+
+In my implementation, I created the following methods:
+
+_**Method               Description**_
+
+insert(int value)       Adds a new value to the heap.
+
+removeMax()             Removes and returns the largest value.
+
+peek()                  Returns the largest value without removing it.
+
+size()                  Returns the number of values stored in the heap.
+
+isEmpty()               Checks if the heap is empty.
+
+
+_**Helper Methods**_
+
+I also created private helper methods to maintain the MaxHeap property.
+
+_**Method               Description**_
+
+heapifyUp()             Moves a value up the tree after insertion.
+
+heapifyDown()           Moves a value down the tree after removal.
+
+swap()                  Swaps two values in the array.
+
+getParent()             Calculates the parent index.
+
+getLeftChild()          Calculates the left child index.
+
+getRightChild()         Calculates the right child index.
 
 _**Research References**_
 
