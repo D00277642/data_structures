@@ -35,3 +35,13 @@ The root is stored at index 0. The parent and child positions are calculated usi
 
 These formulas are used in my implementation to find the parent and child nodes
 
+_**Research References**_
+
+GeeksforGeeks - Introduction
+https://www.geeksforgeeks.org/dsa/introduction-to-max-heap-data-structure/
+
+Codecademy - What is a MaxHeap
+https://www.codecademy.com/article/max-heap
+
+Educative - What Is a Max Heap?
+https://www.educative.io/courses/learn-data-structures-and-algorithms-in-javascript/what-is-a-max-heap
