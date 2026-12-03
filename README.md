@@ -5,9 +5,9 @@ _**Introduction:**_
 
 For this project, I selected the MaxHeap data structure to research and implement.
 
-My aim of this project is to understand the structure, its principles. How it stores info and its core ADT operations.
+My aim for this project is to understand the structure, its principles. How it stores info and its core ADT operations.
 
-I developed a MsxHeap using an integer array with a fixed capacity of 10 values.
+I developed a MaxHeap using an integer array with a fixed capacity of 10 values.
 I also created a task priority system to demonstrate the data structure in a simple use case.
 
 I created JUnit tests to verify that the implementation behaves as expected for representative inputs and relevant edge cases.
@@ -20,6 +20,8 @@ A MaxHeap is a Data Structure with:
 * The largest value is always stored at the root of the tree.
 
 These properties must be maintained throughout the tree.
+
+A complete binary tree is a tree where all levels are filled except possibly the last level, which is filled from left to right.
 
 _**How does a MaxHeap store information?**_
 
@@ -35,7 +37,7 @@ The root is stored at index 0. The parent and child positions are calculated usi
 
 These formulas are used in my implementation to find the parent and child nodes.
 
-_**Core ADT Operation**_
+_**Core ADT Operations**_
 
 The main operations of a MaxHeap are insertion, removal and peek.
 
@@ -71,6 +73,70 @@ getParent()             Calculates the parent index.
 getLeftChild()          Calculates the left child index.
 
 getRightChild()         Calculates the right child index.
+
+_**How the MaxHeap Works**_
+
+**Insertion (Heapify Up)**
+
+When a new value is inserted:
+
+1. The value is added to the next available position in the array.
+2. The value is compared with its parent.
+3. If the value is larger than its parent, they are swapped.
+4. This repeats until the MaxHeap property is restored.
+
+For example, inserting 100 into the following heap:
+
+                    90
+                /        \
+               /          \
+              70          50
+
+100 is added to the next available position.
+
+                    90
+                /        \
+               /          \
+              70          50
+             /
+           100
+
+100 is swapped with 70 and then with 90.
+
+                    100
+                /         \
+               /           \
+              90           50
+             /
+            70
+
+The largest value is now at the root.
+
+_**Removal (Heapify Down)**_
+
+When the largest value is removed:
+
+1. The root value is saved.
+2. The last value in the heap is moved to the root.
+3. The number of stored values is decreased.
+4. The new root is compared with its children
+5. If necessary, it is swapped with its largest child until the MaxHeap property is restored.
+
+For example, removing 100 from the previous heap moves 70 to the root.
+
+                    70
+                /        \
+               /          \
+              90          50                
+
+70 is then swapped with 90.
+
+                    90
+                /        \
+               /          \
+              70          50
+
+90 is now the largest value and is stored at the root.
 
 _**Research References**_
 
