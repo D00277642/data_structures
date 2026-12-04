@@ -326,11 +326,29 @@ These tests cover normal operations and relevant edge cases to verify the behavi
 
 _**Research References**_
 
-GeeksforGeeks - Introduction
+GeeksforGeeks - Introduction & code
 https://www.geeksforgeeks.org/dsa/introduction-to-max-heap-data-structure/
+
+https://www.geeksforgeeks.org/java/max-heap-in-java/
 
 Codecademy - What is a MaxHeap
 https://www.codecademy.com/article/max-heap
 
 Educative - What Is a Max Heap?
 https://www.educative.io/courses/learn-data-structures-and-algorithms-in-javascript/what-is-a-max-heap
+
+Tutorials Point - Code
+
+https://www.tutorialspoint.com/data_structures_algorithms/heap_data_structure.htm
+
+Leyaa.ai
+
+https://leyaa.ai/codefly/learn/data-structures-theory/qna/what-is-max-heap
+
+_**AI Use**_
+
+I used ChatGPT to help me understand parts of this project.
+
+* Develop images and short videos to help understand MaxHeap visually.
+* Help develop and understand parts of my MaxHeap code, explain how the methods and operations work if i didn't fully understand it in the websites I was using.
+* Help identify coding errors.
