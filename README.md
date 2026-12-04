@@ -298,6 +298,32 @@ Running the Tests
 
 Navigate to MaxHeapTest.java in the test directory and run the JUnit tests.
 
+_**JUnit Testing**_
+
+I created nine JUnit tests in MaxHeapTest.java to verify that my implementation works correctly.
+
+_**Test                    Purpose**_
+
+testEmptyHeap           Checks that a new heap is empty.
+
+testInsert              Checks that values are inserted correctly.
+
+testPeek                Checks that the largest value is returned without removing it.
+
+testRemoveMax           Checks that the largest value is removed correctly.
+
+testDuplicates          Checks that duplicate values are supported.
+
+testNegativeValues      Checks that negative values are supported.
+
+testRemoveEmpty         Checks that an exception is thrown when removing from an empty heap.
+
+testPeekEmpty           Checks that an exception is thrown when viewing an empty heap.
+
+testFullHeap            Checks that an exception is thrown when inserting into a full heap.
+
+These tests cover normal operations and relevant edge cases to verify the behaviour of my MaxHeap implementation.
+
 _**Research References**_
 
 GeeksforGeeks - Introduction
