@@ -345,6 +345,14 @@ Leyaa.ai
 
 https://leyaa.ai/codefly/learn/data-structures-theory/qna/what-is-max-heap
 
+Programiz - 
+
+Heap Data Structure
+
+Opendsa - 
+
+12.17. Heaps and Priority Queues — OpenDSA Data Structures and Algorithms Modules Col
+
 _**AI Use**_
 
 I used ChatGPT to help me understand parts of this project.
@@ -352,3 +360,4 @@ I used ChatGPT to help me understand parts of this project.
 * Develop images and short videos to help understand MaxHeap visually.
 * Help develop and understand parts of my MaxHeap code, explain how the methods and operations work if i didn't fully understand it in the websites I was using.
 * Help identify coding errors.
+* Gif on slide 4 is from chatgpt as I couldn’t find a video or image to demostrate insertion and removal.
